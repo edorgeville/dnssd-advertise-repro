@@ -10,6 +10,7 @@
   # https://devenv.sh/languages/
   languages.javascript = {
     enable = true;
+    package = pkgs.nodejs_25;
     npm.enable = true;
   };
 
